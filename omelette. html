@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="وصفة سهلة وسريعة لتحضير العجة المثالية – classic omelette recipe">
+    <title>Omelette Recipe | وصفة عجة احترافية</title>
+    <style>
+        /* ---------- Global Reset & Variables ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fcf6f0;
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            line-height: 1.5;
+            color: #2c241a;
+            padding: 2rem 1rem;
+        }
+
+        /* بطاقة الوصفة الرئيسية */
+        .recipe-card {
+            max-width: 880px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.02);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .recipe-content {
+            padding: 2.2rem 2rem 2.5rem;
+        }
+
+        /* ترويسة الوصفة */
+        .recipe-header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #c55a2c, #a1371a, #784a2c);
+            background-clip: text;
+            color: transparent;
+            text-align: center;
+            margin-bottom: 0.75rem;
+        }
+
+        .recipe-header p {
+            text-align: center;
+            color: #5e4b38;
+            border-top: 1px solid #f0e2d4;
+            border-bottom: 1px solid #f0e2d4;
+            padding: 1rem 0;
+            margin: 1rem 0;
+            font-size: 1rem;
+        }
+
+        /* قسم وقت التحضير – تصميم أنيق */
+        .prep-box {
+            background-color: #fff4eb;
+            border-radius: 24px;
+            padding: 1.5rem 2rem;
+            margin: 1.8rem 0;
+            border-left: 6px solid #e07a3a;
+        }
+
+        .prep-box h3 {
+            color: #b64926;
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .prep-list {
+            list-style: none;
+            padding-left: 0.5rem;
+        }
+
+        .prep-list li {
+            margin-bottom: 0.7rem;
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .prep-list strong {
+            color: #2c241a;
+            font-weight: 700;
+            min-width: 110px;
+        }
+
+        .prep-list span {
+            color: #5c4734;
+        }
+
+        /* أقسام المكونات والخطوات */
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 2rem 0 1.25rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #f0dcc8;
+            display: inline-block;
+        }
+
+        .ingredients-list, .steps-list {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .ingredients-list li, .steps-list li {
+            margin-bottom: 0.75rem;
+            padding-left: 0.75rem;
+            color: #3e2e22;
+        }
+
+        .steps-list li::marker {
+            color: #e07a3a;
+            font-weight: bold;
+        }
+
+        /* قسم التغذية (جدول احترافي) */
+        .nutrition-section {
+            background: #fefaf5;
+            border-radius: 24px;
+            padding: 1.5rem;
+            margin: 1.8rem 0 0.5rem;
+        }
+
+        .nutrition-grid {
+            margin-top: 1.2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0px;
+        }
+
+        .nutrition-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem 1rem;
+            border-bottom: 1px solid #eedbcb;
+            font-size: 1rem;
+        }
+
+        .nutrition-row:last-child {
+            border-bottom: none;
+        }
+
+        .nutrition-label {
+            font-weight: 500;
+            color: #5b3d26;
+        }
+
+        .nutrition-value {
+            font-weight: 800;
+            color: #bc5a2c;
+            font-size: 1.1rem;
+        }
+
+        hr {
+            margin: 1.6rem 0;
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, #edd9c6, #c99e7a, #edd9c6);
+        }
+
+        /* تحسين للشاشات الصغيرة */
+        @media (max-width: 640px) {
+            .recipe-content {
+                padding: 1.5rem;
+            }
+            .recipe-header h1 {
+                font-size: 2rem;
+            }
+            .section-title {
+                font-size: 1.7rem;
+            }
+            .prep-box {
+                padding: 1rem 1.2rem;
+            }
+            .prep-list strong {
+                min-width: 90px;
+            }
+        }
+
+        /* لمسة احترافية إضافية */
+        .badge-light {
+            background-color: #f7e9df;
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #bc5a2c;
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="recipe-card">
+        <div class="recipe-content">
+            <!-- عنوان الوصفة الرئيسي -->
+            <div class="recipe-header">
+                <h1>🍳 Simple Omelette <br>Recipe</h1>
+                <p>
+                    ✨ An easy and quick dish, perfect for any meal. This classic omelette combines beaten 
+                    eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+                </p>
+            </div>
+
+            <!-- قسم وقت التحضير -->
+            <div class="prep-box">
+                <h3>
+                    <span>⏱️</span> Preparation time
+                </h3>
+                <ul class="prep-list">
+                    <li><strong>Total:</strong> <span>Approximately 10 minutes</span></li>
+                    <li><strong>Preparation:</strong> <span>5 minutes</span></li>
+                    <li><strong>Cooking:</strong> <span>5 minutes</span></li>
+                </ul>
+            </div>
+
+            <!-- المكونات -->
+            <h2 class="section-title">📖 Ingredients</h2>
+            <ul class="ingredients-list">
+                <li>2-3 large eggs</li>
+                <li>Salt, to taste</li>
+                <li>Pepper, to taste</li>
+                <li>1 tablespoon of butter or oil</li>
+                <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+            </ul>
+
+            <hr>
+
+            <!-- التعليمات (خطوات cooking) -->
+            <h2 class="section-title">🍳 Instructions</h2>
+            <ol class="steps-list">
+                <li><strong>Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+                <li><strong>Heat a pan:</strong> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+                <li><strong>Cook the omelette:</strong> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+                <li><strong>Add fillings:</strong> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+                <li><strong>Fold and serve:</strong> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+                <li><strong>Enjoy:</strong> Serve hot, with additional salt and pepper if needed.</li>
+            </ol>
+
+            <hr>
+
+            <!-- معلومات التغذية بشكل أنيق وجدولي -->
+            <h2 class="section-title">🥗 Nutrition</h2>
+            <div class="nutrition-section">
+                <p style="margin-bottom: 0.5rem; opacity: 0.8;">The table below shows nutritional values per serving without the additional fillings.</p>
+                <div class="nutrition-grid">
+                    <div class="nutrition-row">
+                        <span class="nutrition-label">Calories</span>
+                        <span class="nutrition-value">277 kcal</span>
+                    </div>
+                    <div class="nutrition-row">
+                        <span class="nutrition-label">Carbs</span>
+                        <span class="nutrition-value">0g</span>
+                    </div>
+                    <div class="nutrition-row">
+                        <span class="nutrition-label">Protein</span>
+                        <span class="nutrition-value">20g</span>
+                    </div>
+                    <div class="nutrition-row">
+                        <span class="nutrition-label">Fat</span>
+                        <span class="nutrition-value">22g</span>
+                    </div>
+                </div>
+            </div>
+            <p style="font-size: 0.75rem; text-align: center; margin-top: 1.2rem; color: #8f745b;">⭐ Perfect for breakfast or a light meal — enjoy your homemade omelette!</p>
+        </div>
+    </div>
+</body>
+</html>
