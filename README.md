@@ -41,3 +41,13 @@
 ---
 
 ## 📁 هيكلية المشروع
+
+---
+
+## 🚀 كيفية التشغيل والتجربة
+
+### الطريقة الأولى – التحميل المحلي
+```bash
+git clone https://github.com/your-username/simple-omelette-recipe.git
+cd simple-omelette-recipe
+# ثم افتح ملف index.html في متصفحك
